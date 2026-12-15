@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kura Icons · Soft</title>
+  <style>/* CSS */</style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Kura Icons <span>Soft</span></h1>
+      <button id="theme" aria-label="Dark mode" aria-pressed="false"><span></span></button>
+    </header>
+    <div class="tools">
+      <label class="search">
+        <input type="search" placeholder="Search icons" aria-label="Search icons">
+      </label>
+      <div id="sizes" role="group" aria-label="Icon size">
+        <button>16</button><button>20</button><button>24</button><button aria-pressed="true">32</button><button>48</button>
+      </div>
+    </div>
+    <div id="weights" role="group" aria-label="Weight"></div>
+    <div id="tuning" hidden>
+      <label class="stroke">Stroke <input id="stroke" aria-label="Stroke" type="range" min="0.6" max="2.4" step="0.05"><output for="stroke"></output></label>
+      <div id="tint" hidden>
+        <label>Secondary <input id="color" type="color" value="#181716"></label>
+        <label>Opacity <input id="opacity" aria-label="Opacity" type="range" min="0" max="100"><output for="opacity"></output></label>
+      </div>
+      <button id="reset">Reset</button>
+    </div>
+    <div id="icons"></div>
+    <p id="empty" role="status" hidden>No matches. Try another name or action.</p>
+    <dialog aria-labelledby="name">
+      <div class="row"><h2 id="name"></h2><button id="close">Close</button></div>
+      <div id="variant"></div>
+      <div id="sample"></div>
+      <div class="row">
+        <button id="copy">Copy SVG</button>
+        <button id="react">Copy JSX</button>
+        <a id="save">Save SVG</a>
+      </div>
+      <p role="status" id="status"></p>
+    </dialog>
+  </main>
+  <script>
+    const { icons, widths, defaultOpacity } = /* CATALOG */;
+    /* JS */
+  </script>
+</body>
+</html>

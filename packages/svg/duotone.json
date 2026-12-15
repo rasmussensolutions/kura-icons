@@ -1,0 +1,39 @@
+{
+  "heart": {
+    "secondary": "primary"
+  },
+  "bookmark": {
+    "secondary": "primary"
+  },
+  "play": {
+    "secondary": "primary"
+  },
+  "board": {
+    "secondary": "M8.5 2.5h-2C3.2 2.5 2 3.7 2 7v6c0 3.3 1.2 4.5 4.5 4.5h2Z"
+  },
+  "copy": {
+    "secondary": "M7 11c0-3 1-4 4-4h2V6c0-3-1-4-4-4H6C3 2 2 3 2 6v3c0 3 1 4 4 4h1Z"
+  },
+  "search": {
+    "secondary": "M15.15 8.8a6.35 6.35 0 1 1-12.7 0 6.35 6.35 0 1 1 12.7 0Z"
+  },
+  "pause": {
+    "primary": "M4.35 5.25c0-1.28.58-1.9 1.9-1.9s1.9.62 1.9 1.9v9.5c0 1.28-.58 1.9-1.9 1.9s-1.9-.62-1.9-1.9ZM11.85 5.25c0-1.28.58-1.9 1.9-1.9s1.9.62 1.9 1.9v9.5c0 1.28-.58 1.9-1.9 1.9s-1.9-.62-1.9-1.9Z",
+    "secondary": "primary"
+  },
+  "waveform": {
+    "primary": "M2 8.5v3M10 2v16M18 8.5v3",
+    "secondary": "M6 5v10M14 6.25v7.5",
+    "stroke": true
+  },
+  "check": {
+    "primary": "M7.94 14.9c.41-.01.82-.24 1.31-.8L17 5.15",
+    "secondary": "M3 10.55 6.72 14.2c.49.48.9.7 1.32.7",
+    "stroke": true
+  },
+  "arrow-up-right": {
+    "primary": "M5 4.25h7.25c2.6 0 3.5.9 3.5 3.5V15",
+    "secondary": "M4.25 15.75 14.8 5.2",
+    "stroke": true
+  }
+}

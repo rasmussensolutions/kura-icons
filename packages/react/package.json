@@ -1,0 +1,46 @@
+{
+  "name": "@kura-icons/react",
+  "version": "0.1.0",
+  "description": "Kura Soft icons for React with six weights, TypeScript and customizable duotones.",
+  "keywords": [
+    "kura",
+    "icons",
+    "svg",
+    "duotone",
+    "react",
+    "typescript"
+  ],
+  "homepage": "https://github.com/rasmussensolutions/kura-icons#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rasmussensolutions/kura-icons.git",
+    "directory": "packages/react"
+  },
+  "bugs": {
+    "url": "https://github.com/rasmussensolutions/kura-icons/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "LICENSE"
+  ],
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./*": {
+      "types": "./dist/*.d.ts",
+      "import": "./dist/*.js"
+    }
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}

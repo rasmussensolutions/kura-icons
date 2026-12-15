@@ -1,0 +1,12 @@
+{
+  "search": ["find", "zoom", "magnify"],
+  "board": ["layout", "sidebar", "panels", "dashboard"],
+  "bookmark": ["save", "ribbon", "collection", "saved"],
+  "heart": ["love", "favorite", "favourite", "like", "liked"],
+  "copy": ["duplicate", "paste", "clipboard"],
+  "arrow-up-right": ["external", "link", "open", "diagonal"],
+  "play": ["media", "start", "resume"],
+  "pause": ["media", "stop", "playback"],
+  "waveform": ["sound", "audio", "voice", "music"],
+  "check": ["done", "tick", "copied", "confirm", "success"]
+}

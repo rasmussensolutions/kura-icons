@@ -1,0 +1,10 @@
+node_modules/
+dist/
+output/
+.playwright-cli/
+.DS_Store
+*.tgz
+*.tsbuildinfo
+packages/react/generated/
+packages/*/LICENSE
+packages/svg/manifest.json
