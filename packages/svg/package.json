@@ -1,6 +1,6 @@
 {
   "name": "@kura-icons/svg",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Kura Soft icons in six weights as individual SVGs and a versioned JSON catalog.",
   "keywords": [
     "kura",
@@ -27,11 +27,13 @@
     "dist",
     "catalog.json",
     "LICENSE",
-    "manifest.json"
+    "manifest.json",
+    "manifest.sig"
   ],
   "exports": {
     "./*.svg": "./dist/*.svg",
     "./catalog.json": "./catalog.json",
-    "./manifest.json": "./manifest.json"
+    "./manifest.json": "./manifest.json",
+    "./manifest.sig": "./manifest.sig"
   }
 }

@@ -43,6 +43,10 @@ Use fixed imports when the weight never changes. Each fixed module includes only
 
 Each icon also has a direct named import, such as `import { Heart } from "@kura-icons/react/heart"`. The components forward SVG props and refs. They inherit text color and are decorative by default. Give standalone informative icons an `aria-label` or `aria-labelledby`. Label the control itself for icon buttons.
 
+## Release integrity
+
+The [matching SVG package](https://www.npmjs.com/package/@kura-icons/svg) ships a detached signature covering the icon manifest and this React archive’s npm integrity value. See the [release signing guide](https://github.com/rasmussensolutions/kura-icons/blob/main/docs/releases.md#release-signing).
+
 ## Default values
 
 The default size is 20. Pass a number for pixels or a string such as `"1em"`. Set the text color with CSS or the `color` prop. A duotone's secondary layer uses `currentColor` at 0.22 opacity by default.

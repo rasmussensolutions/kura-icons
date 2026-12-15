@@ -38,6 +38,10 @@ The same file is available in the repository after a build at `dist/manifest.jso
 
 Each entry's `paths` holds SVG path data. For outline weights, stroke `outline` with round caps and joins and no fill. For solid icons, fill `fill` without a stroke. For duotone, draw `duotone.secondary` first at the secondary opacity. Stroke it if `duotone.stroke` is true, otherwise fill it. Then stroke `duotone.primary` at full opacity. The primary path can differ from the regular outline.
 
+### Verify a published release
+
+From v0.1.1 onward, resolve the detached signature with `import.meta.resolve("@kura-icons/svg/manifest.sig")`. The signature is added by the approved publishing job. Local builds are unsigned. Use the signature with the exact manifest bytes and the React archive integrity from the matching version. Follow the [signing instructions](https://github.com/rasmussensolutions/kura-icons/blob/main/docs/releases.md#release-signing) and pin the public key independently.
+
 For a remote catalog, pin the package version, check the schema and version, and validate the entries before replacing a working copy. Assign the paths to SVG `d` attributes.
 
 [Source and preview](https://github.com/rasmussensolutions/kura-icons) · [MIT license](https://github.com/rasmussensolutions/kura-icons/blob/main/LICENSE)
