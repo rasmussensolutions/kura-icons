@@ -88,7 +88,10 @@ jobs:
           version="${GITHUB_REF_NAME#v}"
           tar --append --file=svg.tar --owner=0 --group=0 --numeric-owner --mode=0644 --mtime=@499162500 package/manifest.sig
           gzip -n -9 < svg.tar > "packages/$version/kura-icons-svg-$version.tgz"
-          tar -xOf svg.tar package/manifest.sig | cmp - package/manifest.sig
+          signed="packages/$version/kura-icons-svg-$version.tgz"
+          tar -xzOf "$signed" package/manifest.sig | cmp - package/manifest.sig
+          tar -xzOf "$signed" package/manifest.json | cmp - manifest.json
+          tar -xzOf "$signed" package/package.json | jq -e '.exports["./manifest.sig"] == "./manifest.sig"'
       - name: Save approved archives for initial publication and recovery
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

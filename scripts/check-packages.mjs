@@ -24,6 +24,10 @@ try {
     const metadata = JSON.parse(read(join(dir, "package.json")));
     assert.equal(metadata.version, version);
     assert.equal(metadata.publishConfig.access, "public");
+    if (pkg.name === "@kura-icons/svg") {
+      assert.equal(metadata.exports["./manifest.sig"], "./manifest.sig");
+      assert.ok(metadata.files.includes("manifest.sig"));
+    }
     assert.ok(!metadata.private);
     assert.equal(metadata.repository.directory, pkg.name.replace("@kura-icons", "packages"));
     assert.equal(read(join(dir, "LICENSE")), read("LICENSE"));
